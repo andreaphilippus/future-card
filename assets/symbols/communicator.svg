@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>공감 소통가 상징</title>
+  <rect x="7" y="8" width="21" height="16" rx="6"/>
+  <path d="M12 24 L11 29 L16 24"/>
+  <rect x="20" y="18" width="21" height="16" rx="6"/>
+  <path d="M36 34 L37 39 L32 34"/>
+  <path fill="currentColor" stroke="none" d="M26 18 H28 A6 6 0 0 1 22 24 H20 A6 6 0 0 1 26 18 Z"/>
+</svg>

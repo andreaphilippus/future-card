@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <title>캐릭터 9: 짧은 머리와 안경</title>
+  <style>
+    .wear { fill: var(--theme, #BEBDBD); }
+    #navy:target ~ g { --theme: #16284F; }
+    #green:target ~ g { --theme: #226355; }
+    #violet:target ~ g { --theme: #6E5AA3; }
+    #brick:target ~ g { --theme: #B9522F; }
+    #sky:target ~ g { --theme: #8ABADD; }
+    #ochre:target ~ g { --theme: #E6AA2B; }
+  </style>
+  <g id="navy"/><g id="green"/><g id="violet"/><g id="brick"/><g id="sky"/><g id="ochre"/>
+  <g fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="400" height="500" fill="#F1F0EE" stroke="none"/>
+    <path class="wear" fill="#BEBDBD" stroke="none" transform="translate(10 7)" d="M56 500 C56 404 112 360 200 360 C288 360 344 404 344 500 Z"/>
+    <path d="M56 500 C56 404 112 360 198 360"/>
+    <path d="M208 360 C288 360 344 404 344 496"/>
+    <path fill="#fff" d="M172 300 V364 Q200 390 228 364 V300"/>
+    <path fill="#fff" stroke-width="5" d="M172 360 L146 382 L188 404 L200 388 Z"/>
+    <path fill="#fff" stroke-width="5" d="M228 360 L254 382 L212 404 L200 388 Z"/>
+    <path fill="#fff" d="M114 212 C88 204 86 256 114 252"/>
+    <path fill="#fff" d="M286 212 C312 204 314 256 286 252"/>
+    <ellipse fill="#fff" cx="200" cy="212" rx="92" ry="100"/>
+    <path fill="#1E1E1E" stroke="none" d="M106 206 C96 134 148 94 200 94 C252 94 304 134 294 206 C290 184 282 170 270 162 C258 176 238 176 228 160 C216 176 194 176 184 160 C172 176 150 176 140 162 C124 170 112 186 106 206 Z"/>
+    <circle fill="#1E1E1E" stroke="none" cx="168" cy="232" r="8"/>
+    <circle fill="#1E1E1E" stroke="none" cx="232" cy="232" r="8"/>
+    <path stroke-width="5" d="M184 270 Q200 282 216 270"/>
+    <rect stroke-width="5" x="136" y="210" width="56" height="42" rx="14"/>
+    <rect stroke-width="5" x="208" y="210" width="56" height="42" rx="14"/>
+    <path stroke-width="5" d="M192 228 Q200 222 208 228"/>
+    <path stroke-width="5" d="M136 226 L114 222"/>
+    <path stroke-width="5" d="M264 226 L286 222"/>
+  </g>
+</svg>

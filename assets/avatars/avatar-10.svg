@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <title>캐릭터 10: 낮게 묶은 긴 머리와 보청기</title>
+  <style>
+    .wear { fill: var(--theme, #BEBDBD); }
+    #navy:target ~ g { --theme: #16284F; }
+    #green:target ~ g { --theme: #226355; }
+    #violet:target ~ g { --theme: #6E5AA3; }
+    #brick:target ~ g { --theme: #B9522F; }
+    #sky:target ~ g { --theme: #8ABADD; }
+    #ochre:target ~ g { --theme: #E6AA2B; }
+  </style>
+  <g id="navy"/><g id="green"/><g id="violet"/><g id="brick"/><g id="sky"/><g id="ochre"/>
+  <g fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="400" height="500" fill="#F1F0EE" stroke="none"/>
+    <path class="wear" fill="#BEBDBD" stroke="none" transform="translate(10 7)" d="M56 500 C56 404 112 360 200 360 C288 360 344 404 344 500 Z"/>
+    <path d="M56 500 C56 404 112 360 198 360"/>
+    <path d="M208 360 C288 360 344 404 344 496"/>
+    <path fill="#fff" stroke-width="5" d="M150 358 C158 400 242 400 250 358 Z"/>
+    <path fill="#1E1E1E" stroke="#fff" stroke-width="5" d="M228 300 C262 312 284 346 286 388 C288 420 278 446 262 462 C256 438 252 410 246 384 C240 352 232 326 220 312 Z"/>
+    <path stroke="#fff" stroke-width="5" d="M246 330 L270 322"/>
+    <path fill="#fff" d="M172 300 V364 Q200 390 228 364 V300"/>
+    <path fill="#fff" stroke-width="5" d="M96 192 C84 196 78 214 80 232 C82 242 92 242 94 232 Z"/>
+    <path fill="#fff" d="M114 212 C88 204 86 256 114 252"/>
+    <path fill="#fff" d="M286 212 C312 204 314 256 286 252"/>
+    <ellipse fill="#fff" cx="200" cy="212" rx="92" ry="100"/>
+    <path fill="#1E1E1E" stroke="none" d="M107 214 C100 144 146 98 200 98 C254 98 300 144 293 214 C288 180 272 152 236 134 C180 142 128 168 107 214 Z"/>
+    <circle fill="#1E1E1E" stroke="none" cx="168" cy="232" r="8"/>
+    <circle fill="#1E1E1E" stroke="none" cx="232" cy="232" r="8"/>
+    <path stroke-width="5" d="M184 270 Q200 282 216 270"/>
+    <path stroke-width="5" d="M96 194 C108 190 116 206 108 226"/>
+    <circle fill="#1E1E1E" stroke="none" cx="107" cy="232" r="6"/>
+  </g>
+</svg>

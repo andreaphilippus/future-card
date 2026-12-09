@@ -1,0 +1,138 @@
+/*
+ * 나의 미래 명함 만들기: design tokens
+ * Source of the values: docs/design/design-system.md. Change both together.
+ * Kiosk values are CSS px on a 55-inch 1920x1080 panel (0.634 mm per px).
+ * Wall values are CSS px on an 85-inch 3840x2160 panel (0.490 mm per px).
+ */
+
+:root {
+  /* ---- Colour: base, surface, text ---- */
+  --c-wall-900: #1E1E1E;       /* top bar, dock, scrim */
+  --c-wall-800: #2B2B2B;       /* kiosk and wall background */
+  --c-wall-700: #3C3C3C;       /* museum charcoal C78 M71 Y69 K37; raised areas, disabled fill */
+  --c-line: #8A8A8A;           /* borders; 4.10:1 on wall-800, 3.45:1 on panel */
+  --c-grey-300: #BEBDBD;       /* museum grey C30 M23 Y22 K0; secondary text on dark, 7.55:1 */
+  --c-panel: #FFFFFF;          /* panels, answer options, name plate, camera stage */
+  --c-panel-2: #F1F0EE;        /* avatar ground, input field */
+  --c-ink: #1E1E1E;            /* text on light and on amber */
+  --c-ink-2: #555555;          /* secondary text on light, 7.46:1 */
+  --c-accent: #FCCB37;         /* museum yellow C0 M24 Y82 K0; "your turn" */
+  --c-accent-press: #F9BB0F;
+  --c-on-accent: #1E1E1E;      /* 10.91:1 */
+  --c-error: #B72A2D;          /* museum red; 6.21:1 on panel */
+  --c-error-on-dark: #F09192;  /* 6.18:1 on wall-800 */
+  --c-scrim: rgb(30 30 30 / 0.8);
+
+  /* ---- Colour: the six card colours (the guest chooses; not tied to a type) ---- */
+  --theme-navy: #16284F;    --on-theme-navy: #FFFFFF;    /* 14.48:1 */
+  --theme-green: #226355;   --on-theme-green: #FFFFFF;   /*  7.04:1 */
+  --theme-violet: #6E5AA3;  --on-theme-violet: #FFFFFF;  /*  5.75:1 */
+  --theme-brick: #B9522F;   --on-theme-brick: #FFFFFF;   /*  4.87:1 */
+  --theme-sky: #8ABADD;     --on-theme-sky: #1E1E1E;     /*  8.06:1 */
+  --theme-ochre: #E6AA2B;   --on-theme-ochre: #1E1E1E;   /*  8.06:1 */
+
+  /* ---- Typography: families (bundle locally; both SIL OFL 1.1) ---- */
+  --font-display: "Do Hyeon", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --font-text: "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --weight-text: 500;
+  --weight-strong: 700;
+  --weight-heavy: 800;
+  --lh-display: 1.15;
+  --lh-text: 1.45;
+
+  /* ---- Typography: kiosk scale ---- */
+  --k-display-xl: 128px;  /* 81 mm  home title */
+  --k-display-l: 88px;    /* 56 mm  home question, type name */
+  --k-display-m: 64px;    /* 41 mm  screen titles */
+  --k-title: 48px;        /* 30 mm  question text, type message */
+  --k-body-l: 36px;       /* 23 mm  answer options, buttons */
+  --k-body: 28px;         /* 18 mm  helper and consent text */
+  --k-caption: 22px;      /* 14 mm  minimum */
+
+  /* ---- Typography: wall scale ---- */
+  --w-counter: 240px;     /* 118 mm */
+  --w-display: 200px;     /*  98 mm */
+  --w-quote: 72px;        /*  35 mm  readable to 6.1 m */
+  --w-tile-name: 56px;    /*  27 mm  readable to 4.7 m; nickname up to 5 characters */
+  --w-tile-name-s: 40px;  /*  20 mm  nickname 6 to 8 characters */
+  --w-tile-type: 40px;    /*  20 mm  readable to 3.4 m */
+  --w-tile-body: 34px;    /*  17 mm  readable to 2.9 m; minimum */
+
+  /* ---- Spacing (base 8) ---- */
+  --s-1: 8px;
+  --s-2: 16px;
+  --s-3: 24px;
+  --s-4: 32px;
+  --s-6: 48px;
+  --s-8: 64px;
+  --s-12: 96px;
+  --s-16: 128px;
+  --k-margin: 48px;     /* 30 mm; at most 64 px at 1920x1080 and 48 px at 1080x1920 */
+  --k-topbar-h: 48px;
+  --k-dock-h: 152px;
+  --w-margin-x: 102px;
+  --w-margin-y: 96px;
+
+  /* ---- Radius: the corner shows the role ---- */
+  --r-0: 0;          /* walls, strips, tags, name plates */
+  --r-touch: 8px;    /* anything that can be touched */
+  --r-card: 16px;    /* the card on screen, sheets */
+  --r-full: 50%;     /* ring nodes only */
+
+  /* ---- Stroke ---- */
+  --stroke-hair: 2px;
+  --stroke-std: 4px;
+  --stroke-line: 6px;      /* tail line, progress line, selected ring */
+  --stroke-keyline: 4px;   /* white keyline round a card on a dark background */
+  --w-stroke-hair: 4px;
+  --w-stroke-std: 8px;
+  --w-stroke-line: 10px;   /* the wall line */
+  --w-stroke-keyline: 6px;
+
+  /* ---- Elevation: none. Depth is a tone step, a border, or the scrim. ---- */
+  --elevation: none;
+
+  /* ---- Touch targets (kiosk) ---- */
+  --touch-min: 64px;       /* 41 mm */
+  --touch-std: 88px;       /* 56 mm */
+  --touch-primary: 120px;  /* 76 mm */
+  --touch-gap: 16px;       /* 10 mm */
+  --key-w: 88px;
+  --key-h: 80px;
+  --key-gap: 12px;
+
+  /* ---- Card and tile ---- */
+  --card-ratio: 5 / 9;       /* master 1080 x 1944; the wide card of the kiosk screens is 1944 x 1080 */
+  --card-photo-ratio: 4 / 5;
+  --tile-w: 416px;
+  --tile-h: 588px;
+  --tile-gap: 44px;
+
+  /* ---- Motion ---- */
+  --dur-press: 100ms;
+  --dur-fast: 200ms;
+  --dur-base: 320ms;
+  --dur-slow: 600ms;
+  --dur-draw: 1200ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-linear: linear;
+}
+
+/* A card, a tile or a swatch takes its colour from data-theme. */
+[data-theme="navy"]   { --theme: var(--theme-navy);   --on-theme: var(--on-theme-navy); }
+[data-theme="green"]  { --theme: var(--theme-green);  --on-theme: var(--on-theme-green); }
+[data-theme="violet"] { --theme: var(--theme-violet); --on-theme: var(--on-theme-violet); }
+[data-theme="brick"]  { --theme: var(--theme-brick);  --on-theme: var(--on-theme-brick); }
+[data-theme="sky"]    { --theme: var(--theme-sky);    --on-theme: var(--on-theme-sky); }
+[data-theme="ochre"]  { --theme: var(--theme-ochre);  --on-theme: var(--on-theme-ochre); }
+
+/* Reduced motion: nothing moves; changes are a short cross-fade. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-base: 200ms;
+    --dur-slow: 200ms;
+    --dur-draw: 0ms;
+  }
+}

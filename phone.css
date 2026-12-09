@@ -1,0 +1,28 @@
+/* The phone page: the colours are those of tokens.css (a copy of web/tokens.css). Everything is loaded from this folder. */
+@font-face {
+  font-family: "Pretendard";
+  src: url("fonts/PretendardVariable.woff2") format("woff2");
+  font-weight: 45 920;
+  font-display: block;
+}
+@font-face {
+  font-family: "Do Hyeon";
+  src: url("fonts/DoHyeon-Regular.ttf") format("truetype");
+  font-display: block;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0; padding: 24px 20px 40px; background: var(--c-wall-800); color: var(--c-panel); text-align: center;
+  font: 500 18px/1.45 var(--font-text); word-break: keep-all;
+}
+main { max-width: 440px; margin: 0 auto; }
+h1 { margin: 0 0 8px; font-family: var(--font-display); font-weight: 400; font-size: 28px; }
+p { margin: 0 0 12px; }
+.who { color: var(--c-grey-300); }
+[hidden] { display: none !important; }
+#picture, #canvas { display: block; width: 100%; height: auto; margin: 0 auto 20px; border-radius: 12px; }
+.button {
+  display: block; margin: 0 0 16px; padding: 16px; background: var(--c-accent); color: var(--c-on-accent);
+  border-radius: 8px; font-weight: 800; font-size: 20px; text-decoration: none;
+}
+.help { color: var(--c-grey-300); font-size: 16px; }

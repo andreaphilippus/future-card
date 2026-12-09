@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <title>캐릭터 12: 종이비행기</title>
+  <style>
+    .wear { fill: var(--theme, #BEBDBD); }
+    #navy:target ~ g { --theme: #16284F; }
+    #green:target ~ g { --theme: #226355; }
+    #violet:target ~ g { --theme: #6E5AA3; }
+    #brick:target ~ g { --theme: #B9522F; }
+    #sky:target ~ g { --theme: #8ABADD; }
+    #ochre:target ~ g { --theme: #E6AA2B; }
+  </style>
+  <g id="navy"/><g id="green"/><g id="violet"/><g id="brick"/><g id="sky"/><g id="ochre"/>
+  <g fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="400" height="500" fill="#F1F0EE" stroke="none"/>
+    <path class="wear" fill="#BEBDBD" stroke="none" transform="translate(10 7)" d="M364 92 L160 300 L208 440 Z"/>
+    <path d="M364 92 L160 300 L208 440 Z"/>
+    <path fill="#fff" d="M364 92 L36 196 L160 300 Z"/>
+    <circle fill="#1E1E1E" stroke="none" cx="136" cy="222" r="8"/>
+    <circle fill="#1E1E1E" stroke="none" cx="200" cy="222" r="8"/>
+    <path stroke-width="5" d="M152 256 Q168 268 184 256"/>
+  </g>
+</svg>

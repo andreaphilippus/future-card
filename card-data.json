@@ -1,0 +1,35 @@
+{
+ "museum": "대구광역시교육청 교육역사관",
+ "types": {
+  "communicator": {
+   "name": "공감 소통가",
+   "english": "Empathetic Communicator",
+   "message": "사람의 마음을 이해하고 세상을 연결하는 사람"
+  },
+  "leader": {
+   "name": "상생 리더",
+   "english": "Collaborative Leader",
+   "message": "함께 성장하며 더 나은 세상을 만드는 사람"
+  },
+  "inquirer": {
+   "name": "창의 탐구가",
+   "english": "Creative Inquirer",
+   "message": "작은 궁금증에서 새로운 가능성을 발견하는 사람"
+  },
+  "innovator": {
+   "name": "미래 혁신가",
+   "english": "Future Innovator",
+   "message": "새로운 생각으로 세상의 변화를 이끄는 사람"
+  },
+  "changemaker": {
+   "name": "가치 실천가",
+   "english": "Principled Changemaker",
+   "message": "올바른 가치와 균형 잡힌 판단으로 세상을 변화시키는 사람"
+  },
+  "pioneer": {
+   "name": "미래 개척자",
+   "english": "Future Pioneer",
+   "message": "두려움을 넘어 새로운 길을 만들어가는 사람"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <title>캐릭터 6: 양 갈래 땋은 머리</title>
+  <style>
+    .wear { fill: var(--theme, #BEBDBD); }
+    #navy:target ~ g { --theme: #16284F; }
+    #green:target ~ g { --theme: #226355; }
+    #violet:target ~ g { --theme: #6E5AA3; }
+    #brick:target ~ g { --theme: #B9522F; }
+    #sky:target ~ g { --theme: #8ABADD; }
+    #ochre:target ~ g { --theme: #E6AA2B; }
+  </style>
+  <g id="navy"/><g id="green"/><g id="violet"/><g id="brick"/><g id="sky"/><g id="ochre"/>
+  <g fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="400" height="500" fill="#F1F0EE" stroke="none"/>
+    <path class="wear" fill="#BEBDBD" stroke="none" transform="translate(10 7)" d="M56 500 C56 404 112 360 200 360 C288 360 344 404 344 500 Z"/>
+    <path d="M56 500 C56 404 112 360 198 360"/>
+    <path d="M208 360 C288 360 344 404 344 496"/>
+    <path stroke="#fff" stroke-width="42" stroke-dasharray="0 28" d="M104 262 Q98 320 106 376"/>
+    <path stroke="#fff" stroke-width="42" stroke-dasharray="0 28" d="M296 262 Q302 320 294 376"/>
+    <path stroke-width="34" stroke-dasharray="0 28" d="M104 262 Q98 320 106 376"/>
+    <path stroke-width="34" stroke-dasharray="0 28" d="M296 262 Q302 320 294 376"/>
+    <path fill="#1E1E1E" stroke="#fff" stroke-width="5" d="M95 402 H117 Q114 424 106 440 Q98 424 95 402 Z"/>
+    <path fill="#1E1E1E" stroke="#fff" stroke-width="5" d="M283 402 H305 Q302 424 294 440 Q286 424 283 402 Z"/>
+    <path fill="#fff" d="M172 300 V364 Q200 390 228 364 V300"/>
+    <path fill="#fff" stroke-width="5" d="M172 360 L146 382 L188 404 L200 388 Z"/>
+    <path fill="#fff" stroke-width="5" d="M228 360 L254 382 L212 404 L200 388 Z"/>
+    <path fill="#fff" d="M114 212 C88 204 86 256 114 252"/>
+    <path fill="#fff" d="M286 212 C312 204 314 256 286 252"/>
+    <ellipse fill="#fff" cx="200" cy="212" rx="92" ry="100"/>
+    <path fill="#1E1E1E" stroke="none" d="M106 216 C98 142 146 98 200 98 C254 98 302 142 294 216 C284 184 256 150 200 126 C144 150 116 184 106 216 Z"/>
+    <circle fill="#1E1E1E" stroke="none" cx="168" cy="232" r="8"/>
+    <circle fill="#1E1E1E" stroke="none" cx="232" cy="232" r="8"/>
+    <path stroke-width="5" d="M184 270 Q200 282 216 270"/>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Everything comes from this folder. No script, font or picture of another site, no inline script. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>나의 미래 명함</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="phone.css">
+<script type="module" src="phone.js"></script>
+</head>
+<body>
+<main>
+  <section id="loading" data-testid="loading"><p>명함을 그리는 중이에요…</p></section>
+  <section id="card" data-testid="card-view" hidden>
+    <h1>나의 미래 명함</h1>
+    <p class="who"><span data-testid="nickname" id="nickname"></span></p>
+    <!-- The card is drawn on the canvas, then shown as a picture, which a phone can save. -->
+    <canvas id="canvas" data-testid="card-canvas" hidden></canvas>
+    <img id="picture" data-testid="card-picture" alt="나의 미래 명함" hidden>
+    <!-- Outside the canvas: the text of the card comes from the link, which anybody can make. -->
+    <p class="help" data-testid="guest-written">이 명함의 글은 관람객이 직접 쓴 것입니다.</p>
+    <a id="save" class="button" data-testid="save" download="my-future-card.png" hidden>사진으로 저장</a>
+    <p class="help" data-testid="help-iphone">아이폰에서는 명함 그림을 길게 누른 뒤 '사진 앱에 저장'을 눌러 주세요.</p>
+  </section>
+  <section id="error" data-testid="error" hidden>
+    <h1>명함을 읽지 못했어요</h1>
+    <p>전시관 키오스크의 QR코드를 휴대폰 카메라로 다시 찍어 주세요.</p>
+  </section>
+</main>
+</body>
+</html>

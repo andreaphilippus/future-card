@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <title>캐릭터 3: 긴 생머리</title>
+  <style>
+    .wear { fill: var(--theme, #BEBDBD); }
+    #navy:target ~ g { --theme: #16284F; }
+    #green:target ~ g { --theme: #226355; }
+    #violet:target ~ g { --theme: #6E5AA3; }
+    #brick:target ~ g { --theme: #B9522F; }
+    #sky:target ~ g { --theme: #8ABADD; }
+    #ochre:target ~ g { --theme: #E6AA2B; }
+  </style>
+  <g id="navy"/><g id="green"/><g id="violet"/><g id="brick"/><g id="sky"/><g id="ochre"/>
+  <g fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="400" height="500" fill="#F1F0EE" stroke="none"/>
+    <path class="wear" fill="#BEBDBD" stroke="none" transform="translate(10 7)" d="M56 500 C56 404 112 360 200 360 C288 360 344 404 344 500 Z"/>
+    <path d="M56 500 C56 404 112 360 198 360"/>
+    <path d="M208 360 C288 360 344 404 344 496"/>
+    <path fill="#fff" stroke-width="5" d="M150 358 C158 400 242 400 250 358 Z"/>
+    <path fill="#fff" d="M172 300 V364 Q200 390 228 364 V300"/>
+    <ellipse fill="#fff" cx="200" cy="212" rx="92" ry="100"/>
+    <path fill="#fff" d="M96 446 C88 364 86 284 92 222 C98 142 146 92 200 92 C254 92 302 142 308 222 C314 284 312 364 304 446 H266 C276 384 280 320 278 264 C276 216 252 166 200 134 C148 166 124 216 122 264 C120 320 124 384 134 446 Z"/>
+    <path stroke-width="5" d="M110 236 C104 300 106 370 112 428"/>
+    <path stroke-width="5" d="M290 236 C296 300 294 370 288 428"/>
+    <path stroke-width="5" d="M172 122 C142 140 120 172 112 214"/>
+    <path stroke-width="5" d="M228 122 C258 140 280 172 288 214"/>
+    <circle fill="#1E1E1E" stroke="none" cx="168" cy="232" r="8"/>
+    <circle fill="#1E1E1E" stroke="none" cx="232" cy="232" r="8"/>
+    <path stroke-width="5" d="M184 270 Q200 282 216 270"/>
+  </g>
+</svg>

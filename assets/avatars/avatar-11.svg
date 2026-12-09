@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <title>캐릭터 11: 화분의 새싹</title>
+  <style>
+    .wear { fill: var(--theme, #BEBDBD); }
+    #navy:target ~ g { --theme: #16284F; }
+    #green:target ~ g { --theme: #226355; }
+    #violet:target ~ g { --theme: #6E5AA3; }
+    #brick:target ~ g { --theme: #B9522F; }
+    #sky:target ~ g { --theme: #8ABADD; }
+    #ochre:target ~ g { --theme: #E6AA2B; }
+  </style>
+  <g id="navy"/><g id="green"/><g id="violet"/><g id="brick"/><g id="sky"/><g id="ochre"/>
+  <g fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="400" height="500" fill="#F1F0EE" stroke="none"/>
+    <path d="M200 230 C200 200 196 178 200 152"/>
+    <path fill="#fff" d="M200 168 C168 172 132 154 122 110 C164 102 196 126 200 168 Z"/>
+    <path fill="#fff" d="M200 152 C232 152 270 130 276 84 C234 82 202 110 200 152 Z"/>
+    <path stroke-width="5" d="M188 154 C172 144 152 130 140 118"/>
+    <path stroke-width="5" d="M212 138 C230 126 250 110 262 96"/>
+    <path fill="#fff" d="M104 286 L122 500 H278 L296 286 Z"/>
+    <path class="wear" fill="#BEBDBD" stroke="none" transform="translate(10 7)" d="M96 230 H304 Q312 230 312 238 V278 Q312 286 304 286 H96 Q88 286 88 278 V238 Q88 230 96 230 Z"/>
+    <path d="M96 230 H304 Q312 230 312 238 V278 Q312 286 304 286 H96 Q88 286 88 278 V238 Q88 230 96 230 Z"/>
+    <circle fill="#1E1E1E" stroke="none" cx="168" cy="332" r="8"/>
+    <circle fill="#1E1E1E" stroke="none" cx="232" cy="332" r="8"/>
+    <path stroke-width="5" d="M184 362 Q200 374 216 362"/>
+  </g>
+</svg>
