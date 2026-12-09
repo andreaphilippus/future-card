@@ -17,7 +17,8 @@ body {
 }
 main { max-width: 440px; margin: 0 auto; }
 h1 { margin: 0 0 8px; font-family: var(--font-display); font-weight: 400; font-size: 28px; }
-p { margin: 0 0 12px; }
+/* No word left alone on a last line of a phone-width paragraph. */
+p { margin: 0 0 12px; text-wrap: balance; }
 .who { color: var(--c-grey-300); }
 [hidden] { display: none !important; }
 #picture, #canvas { display: block; width: 100%; height: auto; margin: 0 auto 20px; border-radius: 12px; }
